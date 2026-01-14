@@ -1,0 +1,721 @@
+2025-09-09 11:01:11,263 - INFO - PyTorch CUDA available: False
+2025-09-09 11:01:11,263 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 11:01:11,490 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:01:11,511 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:01:11,700 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-09 11:01:12,049 - INFO - File 03 BC TTPTHT.signed-4.pdf đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:01:12,055 - INFO - Đã xử lý file từ thư mục: E://data\03 BC TTPTHT.signed-4.pdf
+2025-09-09 11:01:12,093 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:01:12,134 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:01:12,135 - INFO - File 108UBND-PVH-XH-XuanPhu.pdf đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:01:12,137 - INFO - Đã xử lý file từ thư mục: E://data\108UBND-PVH-XH-XuanPhu.pdf
+2025-09-09 11:01:12,185 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:01:12,244 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:01:12,245 - INFO - File 326UBND-VHXH-DaiLoc.pdf đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:01:12,248 - INFO - Đã xử lý file từ thư mục: E://data\326UBND-VHXH-DaiLoc.pdf
+2025-09-09 11:01:12,871 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:01:12,923 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:01:12,927 - INFO - File bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:01:12,934 - INFO - Đã xử lý file từ thư mục: E://data\bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx
+2025-09-09 11:01:13,010 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:01:13,061 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:01:13,063 - INFO - File Nhutlt.docx đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:01:13,064 - INFO - Đã xử lý file từ thư mục: E://data\Nhutlt.docx
+2025-09-09 11:06:34,474 - INFO - PyTorch CUDA available: False
+2025-09-09 11:06:34,474 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 11:06:34,705 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:06:34,758 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:06:34,962 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-09 11:06:35,333 - INFO - File 03 BC TTPTHT.signed-4.pdf đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:06:35,336 - INFO - Đã xử lý file từ thư mục: E://data\03 BC TTPTHT.signed-4.pdf
+2025-09-09 11:06:35,373 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:06:35,425 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:06:35,426 - INFO - File 108UBND-PVH-XH-XuanPhu.pdf đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:06:35,427 - INFO - Đã xử lý file từ thư mục: E://data\108UBND-PVH-XH-XuanPhu.pdf
+2025-09-09 11:06:35,465 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:06:35,513 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:06:35,514 - INFO - File 326UBND-VHXH-DaiLoc.pdf đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:06:35,516 - INFO - Đã xử lý file từ thư mục: E://data\326UBND-VHXH-DaiLoc.pdf
+2025-09-09 11:06:36,056 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:06:36,094 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:06:36,096 - INFO - File bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:06:36,097 - INFO - Đã xử lý file từ thư mục: E://data\bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx
+2025-09-09 11:06:36,160 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 11:06:36,223 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 11:06:36,228 - INFO - File Nhutlt.docx đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 11:06:36,232 - INFO - Đã xử lý file từ thư mục: E://data\Nhutlt.docx
+2025-09-09 14:08:16,327 - INFO - PyTorch CUDA available: False
+2025-09-09 14:08:16,346 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 14:08:16,763 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 14:08:16,814 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 14:08:17,099 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-09 14:08:17,641 - INFO - File 03 BC TTPTHT.signed-4.pdf đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 14:08:17,644 - INFO - Đã xử lý file từ thư mục: E://data\03 BC TTPTHT.signed-4.pdf
+2025-09-09 14:08:17,671 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 14:08:17,723 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 14:08:17,725 - INFO - File 108UBND-PVH-XH-XuanPhu.pdf đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 14:08:17,726 - INFO - Đã xử lý file từ thư mục: E://data\108UBND-PVH-XH-XuanPhu.pdf
+2025-09-09 14:08:17,779 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 14:08:17,832 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 14:08:17,834 - INFO - File 326UBND-VHXH-DaiLoc.pdf đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 14:08:17,836 - INFO - Đã xử lý file từ thư mục: E://data\326UBND-VHXH-DaiLoc.pdf
+2025-09-09 14:08:18,543 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 14:08:18,596 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 14:08:18,600 - INFO - File bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 14:08:18,603 - INFO - Đã xử lý file từ thư mục: E://data\bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx
+2025-09-09 14:08:18,746 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 14:08:18,785 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-09-09 14:08:18,797 - INFO - File Nhutlt.docx đã tồn tại trong Chroma DB, bỏ qua.
+2025-09-09 14:08:18,799 - INFO - Đã xử lý file từ thư mục: E://data\Nhutlt.docx
+2025-09-09 14:08:46,496 - INFO - PyTorch CUDA available: False
+2025-09-09 14:08:46,497 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 14:08:46,513 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 14:08:46,764 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-09 14:08:52,589 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(5.478344)}] on cpu
+2025-09-09 14:09:08,807 - INFO - HTTP Request: POST http://10.197.11.5:11435/api/chat "HTTP/1.1 200 OK"
+2025-09-09 14:09:41,987 - INFO - PyTorch CUDA available: False
+2025-09-09 14:09:41,988 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 14:09:42,006 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 14:09:42,287 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-09 14:09:45,510 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-6.4252987)}] on cpu
+2025-09-09 14:09:52,692 - INFO - HTTP Request: POST http://10.197.11.5:11435/api/chat "HTTP/1.1 200 OK"
+2025-09-09 14:44:04,637 - INFO - PyTorch CUDA available: False
+2025-09-09 14:44:04,637 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 14:44:05,298 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-09 14:44:13,320 - INFO - Đã xử lý file từ thư mục: E://data\03 BC TTPTHT.signed-4.pdf
+2025-09-09 14:44:13,897 - INFO - Đã xử lý file từ thư mục: E://data\108UBND-PVH-XH-XuanPhu.pdf
+2025-09-09 14:44:14,637 - INFO - Đã xử lý file từ thư mục: E://data\326UBND-VHXH-DaiLoc.pdf
+2025-09-09 14:44:18,017 - INFO - Đã xử lý file từ thư mục: E://data\bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx
+2025-09-09 14:44:19,006 - INFO - Đã xử lý file từ thư mục: E://data\Nhutlt.docx
+2025-09-09 14:44:44,946 - INFO - PyTorch CUDA available: False
+2025-09-09 14:44:44,946 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 14:44:44,953 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 14:44:45,212 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-09 14:44:48,929 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(6.844248)}] on cpu
+2025-09-09 14:44:57,678 - INFO - HTTP Request: POST http://10.197.11.5:11435/api/chat "HTTP/1.1 200 OK"
+2025-09-09 14:45:08,839 - INFO - Relevant IDs: [0]
+2025-09-09 14:46:07,025 - INFO - PyTorch CUDA available: False
+2025-09-09 14:46:07,025 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 14:46:07,047 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 14:46:07,247 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-09 14:46:10,542 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(7.2315316)}] on cpu
+2025-09-09 14:46:11,132 - INFO - HTTP Request: POST http://10.197.11.5:11435/api/chat "HTTP/1.1 200 OK"
+2025-09-09 14:46:37,830 - INFO - Relevant IDs: [0]
+2025-09-09 15:19:11,829 - INFO - PyTorch CUDA available: False
+2025-09-09 15:19:11,830 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 15:19:14,526 - ERROR - Lỗi kết nối tới Ollama server http://10.197.11.5:11435: HTTPConnectionPool(host='10.197.11.5', port=11435): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002A6C5587020>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-09-09 15:19:19,226 - ERROR - Lỗi kết nối tới Ollama server http://10.197.11.5:11435: HTTPConnectionPool(host='10.197.11.5', port=11435): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002A6C5587350>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-09-09 15:19:23,968 - ERROR - Lỗi kết nối tới Ollama server http://10.197.11.5:11435: HTTPConnectionPool(host='10.197.11.5', port=11435): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002A6C5585480>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-09-09 15:19:23,969 - ERROR - Lỗi khi xử lý câu hỏi: HTTPConnectionPool(host='10.197.11.5', port=11435): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002A6C5585480>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-09-09 15:32:33,493 - INFO - PyTorch CUDA available: False
+2025-09-09 15:32:33,493 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 15:49:30,026 - INFO - PyTorch CUDA available: False
+2025-09-09 15:49:30,026 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 15:50:03,246 - INFO - Đã xử lý file từ thư mục: E://data\03 BC TTPTHT.signed-4.pdf
+2025-09-09 15:50:07,029 - INFO - Đã xử lý file từ thư mục: E://data\108UBND-PVH-XH-XuanPhu.pdf
+2025-09-09 15:50:10,608 - INFO - Đã xử lý file từ thư mục: E://data\326UBND-VHXH-DaiLoc.pdf
+2025-09-09 15:50:28,996 - INFO - Đã xử lý file từ thư mục: E://data\bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx
+2025-09-09 15:50:40,864 - INFO - Đã xử lý file từ thư mục: E://data\Nhutlt.docx
+2025-09-09 15:50:59,840 - INFO - PyTorch CUDA available: False
+2025-09-09 15:50:59,840 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 15:50:59,857 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 15:51:00,083 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-09 15:51:04,539 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-9.896378)}] on cpu
+2025-09-09 15:51:13,110 - INFO - HTTP Request: POST http://10.197.11.5:11435/api/chat "HTTP/1.1 200 OK"
+2025-09-09 15:51:17,936 - INFO - Relevant IDs: [0]
+2025-09-09 15:53:45,735 - INFO - PyTorch CUDA available: False
+2025-09-09 15:53:45,736 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 15:53:45,772 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 15:53:46,030 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-09 15:53:50,616 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-7.811004)}] on cpu
+2025-09-09 15:53:51,357 - INFO - HTTP Request: POST http://10.197.11.5:11435/api/chat "HTTP/1.1 200 OK"
+2025-09-09 15:53:58,478 - INFO - Relevant IDs: [0]
+2025-09-09 15:54:06,615 - INFO - PyTorch CUDA available: False
+2025-09-09 15:54:06,615 - WARNING - No GPU detected, falling back to CPU.
+2025-09-09 15:54:06,622 - INFO - Kết nối tới Ollama server thành công.
+2025-09-09 15:54:06,773 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-09 15:54:09,944 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-4.2907495)}] on cpu
+2025-09-09 15:54:10,492 - INFO - HTTP Request: POST http://10.197.11.5:11435/api/chat "HTTP/1.1 200 OK"
+2025-09-09 15:54:16,857 - INFO - Relevant IDs: [0]
+2025-09-10 10:24:30,231 - INFO - PyTorch CUDA available: False
+2025-09-10 10:24:30,243 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 10:24:31,046 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-10 10:24:42,423 - INFO - PyTorch CUDA available: False
+2025-09-10 10:24:42,424 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 10:24:48,181 - INFO - Đã xử lý file từ thư mục: E://data\03 BC TTPTHT.signed-4.pdf
+2025-09-10 10:24:48,922 - INFO - Đã xử lý file từ thư mục: E://data\108UBND-PVH-XH-XuanPhu.pdf
+2025-09-10 10:24:49,752 - INFO - Đã xử lý file từ thư mục: E://data\326UBND-VHXH-DaiLoc.pdf
+2025-09-10 10:24:52,661 - INFO - Đã xử lý file từ thư mục: E://data\bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx
+2025-09-10 10:24:53,589 - INFO - Đã xử lý file từ thư mục: E://data\Nhutlt.docx
+2025-09-10 11:41:46,520 - INFO - PyTorch CUDA available: False
+2025-09-10 11:41:46,532 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 11:41:47,841 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-10 11:42:10,535 - INFO - Đã xử lý file từ thư mục: E://data\03 BC TTPTHT.signed-4.pdf
+2025-09-10 11:42:12,451 - INFO - Đã xử lý file từ thư mục: E://data\108UBND-PVH-XH-XuanPhu.pdf
+2025-09-10 11:42:14,366 - INFO - Đã xử lý file từ thư mục: E://data\326UBND-VHXH-DaiLoc.pdf
+2025-09-10 11:42:25,192 - INFO - Đã xử lý file từ thư mục: E://data\bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx
+2025-09-10 11:42:28,754 - INFO - Đã xử lý file từ thư mục: E://data\Nhutlt.docx
+2025-09-10 11:42:59,980 - INFO - PyTorch CUDA available: False
+2025-09-10 11:42:59,980 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 11:42:59,987 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 11:43:00,273 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 11:43:04,600 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(4.488636)}] on cpu
+2025-09-10 11:43:13,354 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 11:43:20,647 - INFO - Relevant IDs: [0]
+2025-09-10 11:44:13,787 - INFO - PyTorch CUDA available: False
+2025-09-10 11:44:13,788 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 11:44:13,810 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 11:44:14,057 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 11:44:17,643 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(5.1510572)}] on cpu
+2025-09-10 11:44:18,498 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 11:44:23,149 - INFO - Relevant IDs: [0]
+2025-09-10 11:44:42,076 - INFO - PyTorch CUDA available: False
+2025-09-10 11:44:42,076 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 11:44:42,106 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 11:44:42,348 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 11:44:45,754 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(5.176082)}] on cpu
+2025-09-10 11:44:46,462 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 11:44:50,107 - INFO - Relevant IDs: [0]
+2025-09-10 11:46:18,683 - INFO - PyTorch CUDA available: False
+2025-09-10 11:46:18,683 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 11:46:18,690 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 11:46:18,875 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 11:46:22,382 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(4.8549833)}] on cpu
+2025-09-10 11:46:23,137 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 11:46:28,070 - INFO - Relevant IDs: [0]
+2025-09-10 11:47:03,261 - INFO - PyTorch CUDA available: False
+2025-09-10 11:47:03,261 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 11:47:03,275 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 11:47:03,499 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 11:47:07,072 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-11.391266)}] on cpu
+2025-09-10 11:47:07,842 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 11:47:10,099 - INFO - Relevant IDs: [0]
+2025-09-10 11:47:16,327 - INFO - PyTorch CUDA available: False
+2025-09-10 11:47:16,328 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 12:16:29,801 - INFO - PyTorch CUDA available: False
+2025-09-10 12:16:29,801 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 12:16:29,813 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 12:16:30,033 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 12:16:37,746 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(6.4596014)}] on cpu
+2025-09-10 12:16:46,410 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 12:17:11,431 - INFO - Relevant IDs: [0]
+2025-09-10 13:35:57,204 - INFO - PyTorch CUDA available: False
+2025-09-10 13:35:57,205 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:36:19,896 - INFO - Đã xử lý file từ thư mục: E://data\03 BC TTPTHT.signed-4.pdf
+2025-09-10 13:36:21,356 - INFO - Đã xử lý file từ thư mục: E://data\108UBND-PVH-XH-XuanPhu.pdf
+2025-09-10 13:36:23,406 - INFO - Đã xử lý file từ thư mục: E://data\326UBND-VHXH-DaiLoc.pdf
+2025-09-10 13:36:34,403 - INFO - Đã xử lý file từ thư mục: E://data\bang cham cong ngoai gio nam 2025 thang 8 V1.xlsx
+2025-09-10 13:36:38,089 - INFO - Đã xử lý file từ thư mục: E://data\Nhutlt.docx
+2025-09-10 13:36:51,475 - INFO - PyTorch CUDA available: False
+2025-09-10 13:36:51,475 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:36:51,482 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:36:51,773 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:36:55,808 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(5.7011566)}] on cpu
+2025-09-10 13:37:04,729 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:37:07,032 - INFO - Relevant IDs: [0]
+2025-09-10 13:37:33,721 - INFO - PyTorch CUDA available: False
+2025-09-10 13:37:33,722 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:37:33,728 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:37:33,999 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:37:37,601 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(6.2027245)}] on cpu
+2025-09-10 13:37:38,275 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:37:41,587 - INFO - Relevant IDs: [0]
+2025-09-10 13:37:46,330 - INFO - PyTorch CUDA available: False
+2025-09-10 13:37:46,330 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:37:46,337 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:37:46,554 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:37:50,143 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(4.74745)}] on cpu
+2025-09-10 13:37:50,877 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:37:52,467 - INFO - Relevant IDs: [0]
+2025-09-10 13:37:56,578 - INFO - PyTorch CUDA available: False
+2025-09-10 13:37:56,579 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:37:56,585 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:37:56,879 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:38:00,446 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(5.7011566)}] on cpu
+2025-09-10 13:38:01,093 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:38:02,644 - INFO - Relevant IDs: [0]
+2025-09-10 13:38:20,211 - INFO - PyTorch CUDA available: False
+2025-09-10 13:38:20,211 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:38:20,218 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:38:20,395 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:38:24,004 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-3.7969313)}] on cpu
+2025-09-10 13:38:24,855 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:38:39,875 - INFO - Relevant IDs: [0]
+2025-09-10 13:39:10,438 - INFO - PyTorch CUDA available: False
+2025-09-10 13:39:10,438 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:39:10,467 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:39:10,677 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:39:14,149 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-2.6600742)}] on cpu
+2025-09-10 13:39:14,934 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:39:38,260 - INFO - Relevant IDs: [0]
+2025-09-10 13:40:11,909 - INFO - PyTorch CUDA available: False
+2025-09-10 13:40:11,909 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:40:11,936 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:40:12,173 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:40:15,858 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-0.30866337)}] on cpu
+2025-09-10 13:40:16,664 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:40:19,296 - INFO - Relevant IDs: [0]
+2025-09-10 13:40:23,851 - INFO - PyTorch CUDA available: False
+2025-09-10 13:40:23,851 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:40:23,857 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:40:24,101 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:40:27,546 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(5.2044487)}] on cpu
+2025-09-10 13:40:28,300 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:40:36,032 - INFO - Relevant IDs: [0]
+2025-09-10 13:40:52,755 - INFO - PyTorch CUDA available: False
+2025-09-10 13:40:52,755 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:40:52,762 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:40:52,978 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:40:56,422 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-10.756737)}] on cpu
+2025-09-10 13:40:57,175 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:41:01,079 - INFO - Relevant IDs: [0]
+2025-09-10 13:44:11,504 - INFO - PyTorch CUDA available: False
+2025-09-10 13:44:11,504 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:44:11,511 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:44:11,713 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:44:15,343 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-10.172056)}] on cpu
+2025-09-10 13:44:16,061 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:44:18,730 - INFO - Relevant IDs: [0]
+2025-09-10 13:44:24,935 - INFO - PyTorch CUDA available: False
+2025-09-10 13:44:24,935 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:44:24,962 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:44:25,136 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:44:28,740 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-10.156299)}] on cpu
+2025-09-10 13:44:29,401 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:44:32,417 - INFO - Relevant IDs: [0]
+2025-09-10 13:44:49,010 - INFO - PyTorch CUDA available: False
+2025-09-10 13:44:49,010 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:44:49,034 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:44:49,290 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:44:52,787 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-11.394323)}] on cpu
+2025-09-10 13:44:53,593 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:44:55,648 - INFO - Relevant IDs: [0]
+2025-09-10 13:51:52,821 - INFO - PyTorch CUDA available: False
+2025-09-10 13:51:52,822 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:51:52,840 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:51:53,101 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:52:00,669 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-11.394323)}] on cpu
+2025-09-10 13:52:09,372 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:52:11,772 - INFO - Relevant IDs: [0]
+2025-09-10 13:52:54,273 - INFO - PyTorch CUDA available: False
+2025-09-10 13:52:54,273 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:52:54,293 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 13:52:54,530 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 13:52:58,055 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-11.394323)}] on cpu
+2025-09-10 13:52:58,747 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 13:53:02,513 - INFO - Relevant IDs: [0]
+2025-09-10 13:53:09,586 - INFO - PyTorch CUDA available: False
+2025-09-10 13:53:09,587 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 13:53:59,332 - INFO - PyTorch CUDA available: False
+2025-09-10 13:53:59,332 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:06:48,180 - INFO - PyTorch CUDA available: False
+2025-09-10 15:06:48,191 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:06:48,786 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-10 15:07:07,848 - INFO - Đã xử lý file từ thư mục: E://data\Hien trang nang luc ha tang CNTT Da Nang v2 08092025.docx
+2025-09-10 15:07:19,753 - INFO - PyTorch CUDA available: False
+2025-09-10 15:07:19,754 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:07:19,769 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 15:07:20,043 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 15:07:24,108 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(4.974678)}] on cpu
+2025-09-10 15:07:32,949 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 15:07:34,157 - INFO - Relevant IDs: [0]
+2025-09-10 15:08:09,583 - INFO - PyTorch CUDA available: False
+2025-09-10 15:08:09,583 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:08:09,599 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 15:08:09,876 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 15:08:13,178 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(4.974678)}] on cpu
+2025-09-10 15:08:13,863 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 15:08:16,576 - INFO - Relevant IDs: [0]
+2025-09-10 15:08:55,069 - INFO - PyTorch CUDA available: False
+2025-09-10 15:08:55,069 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:08:55,080 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 15:08:55,289 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 15:08:58,895 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-8.357138)}] on cpu
+2025-09-10 15:08:59,929 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 15:09:18,372 - INFO - Relevant IDs: [0]
+2025-09-10 15:14:29,856 - INFO - PyTorch CUDA available: False
+2025-09-10 15:14:29,856 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:14:30,232 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-10 15:14:41,801 - INFO - Đã xử lý file từ thư mục: E://data\Hien trang nang luc ha tang CNTT Da Nang v2 08092025.docx
+2025-09-10 15:15:46,400 - INFO - PyTorch CUDA available: False
+2025-09-10 15:15:46,400 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:15:46,423 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 15:15:46,617 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 15:15:50,283 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-11.190647)}] on cpu
+2025-09-10 15:15:50,998 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 15:16:03,979 - INFO - Relevant IDs: [0]
+2025-09-10 15:16:26,235 - INFO - PyTorch CUDA available: False
+2025-09-10 15:16:26,236 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:16:26,254 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 15:16:26,448 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 15:16:30,102 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-11.346027)}] on cpu
+2025-09-10 15:16:30,752 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 15:16:37,048 - INFO - Relevant IDs: [0]
+2025-09-10 15:18:24,789 - INFO - PyTorch CUDA available: False
+2025-09-10 15:18:24,790 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:18:25,079 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-10 15:18:36,384 - INFO - Đã xử lý file từ thư mục: E://data\Hien trang nang luc ha tang CNTT Da Nang v2 08092025.docx
+2025-09-10 15:19:02,546 - INFO - PyTorch CUDA available: False
+2025-09-10 15:19:02,546 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:19:02,574 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 15:19:02,728 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 15:19:06,212 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(3.361019)}] on cpu
+2025-09-10 15:19:06,927 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 15:19:14,217 - INFO - Relevant IDs: [0]
+2025-09-10 15:20:19,621 - INFO - PyTorch CUDA available: False
+2025-09-10 15:20:19,622 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:20:30,519 - INFO - Đã xử lý file từ thư mục: E://data\Hien trang nang luc ha tang CNTT Da Nang v2 08092025.docx
+2025-09-10 15:21:37,105 - INFO - PyTorch CUDA available: False
+2025-09-10 15:21:37,105 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:27:45,919 - INFO - PyTorch CUDA available: False
+2025-09-10 15:27:45,920 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:28:01,056 - INFO - Đã xử lý file từ thư mục: E://data\Hien trang nang luc ha tang CNTT Da Nang v2 08092025.docx
+2025-09-10 15:44:12,784 - INFO - PyTorch CUDA available: False
+2025-09-10 15:44:12,784 - WARNING - No GPU detected, falling back to CPU.
+2025-09-10 15:44:12,803 - INFO - Kết nối tới Ollama server thành công.
+2025-09-10 15:44:13,088 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-10 15:44:16,539 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(5.2360806)}] on cpu
+2025-09-10 15:44:17,304 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-10 15:44:26,808 - INFO - Relevant IDs: [0]
+2025-09-11 15:40:17,602 - INFO - PyTorch CUDA available: False
+2025-09-11 15:40:17,612 - WARNING - No GPU detected, falling back to CPU.
+2025-09-11 15:40:18,058 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-11 15:40:39,744 - INFO - Đã xử lý file từ thư mục: E://data\Hien trang nang luc ha tang CNTT Da Nang v2 08092025.docx
+2025-09-11 15:40:58,069 - INFO - PyTorch CUDA available: False
+2025-09-11 15:40:58,069 - WARNING - No GPU detected, falling back to CPU.
+2025-09-11 15:40:58,075 - INFO - Kết nối tới Ollama server thành công.
+2025-09-11 15:40:58,334 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-09-11 15:41:02,216 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-8.489926)}] on cpu
+2025-09-11 15:41:12,150 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-11 15:41:25,235 - INFO - Relevant IDs: [0]
+2025-09-11 16:09:54,330 - INFO - PyTorch CUDA available: False
+2025-09-11 16:09:54,331 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:11:12,327 - INFO - PyTorch CUDA available: False
+2025-09-11 16:11:12,328 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:13:00,440 - INFO - PyTorch CUDA available: False
+2025-09-11 16:13:00,440 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:13:03,941 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-11 16:16:07,016 - INFO - PyTorch CUDA available: False
+2025-09-11 16:16:07,017 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:16:07,038 - INFO - Kết nối tới Ollama server thành công.
+2025-09-11 16:16:07,305 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-11 16:16:11,411 - ERROR - Lỗi query vectorstore: Collection expecting embedding with dimension of 1024, got 768
+2025-09-11 16:16:22,025 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-11 16:16:55,939 - INFO - PyTorch CUDA available: False
+2025-09-11 16:16:55,939 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:16:55,945 - INFO - Kết nối tới Ollama server thành công.
+2025-09-11 16:16:56,171 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-11 16:16:56,220 - ERROR - Lỗi query vectorstore: Collection expecting embedding with dimension of 1024, got 768
+2025-09-11 16:16:56,739 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-11 16:17:07,930 - INFO - PyTorch CUDA available: False
+2025-09-11 16:17:07,930 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:17:07,946 - INFO - Kết nối tới Ollama server thành công.
+2025-09-11 16:17:08,139 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-11 16:17:08,286 - ERROR - Lỗi query vectorstore: Collection expecting embedding with dimension of 1024, got 768
+2025-09-11 16:17:08,769 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-11 16:17:29,334 - INFO - PyTorch CUDA available: False
+2025-09-11 16:17:29,334 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:17:59,214 - INFO - PyTorch CUDA available: False
+2025-09-11 16:17:59,214 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:17:59,219 - INFO - Kết nối tới Ollama server thành công.
+2025-09-11 16:17:59,412 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-11 16:17:59,474 - ERROR - Lỗi query vectorstore: Collection expecting embedding with dimension of 1024, got 768
+2025-09-11 16:17:59,949 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-11 16:36:11,032 - INFO - PyTorch CUDA available: False
+2025-09-11 16:36:11,033 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:36:14,908 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-11 16:42:12,378 - INFO - PyTorch CUDA available: False
+2025-09-11 16:42:12,378 - WARNING - No GPU detected, fallback to CPU.
+2025-09-11 16:42:12,386 - INFO - Kết nối tới Ollama server thành công.
+2025-09-11 16:42:12,630 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-11 16:42:17,366 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(5.6224527)}, {'corpus_id': 7, 'score': np.float32(4.085765)}, {'corpus_id': 5, 'score': np.float32(3.6909027)}]
+2025-09-11 16:42:29,195 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-12 09:05:15,877 - INFO - PyTorch CUDA available: False
+2025-09-12 09:05:15,955 - WARNING - No GPU detected, fallback to CPU.
+2025-09-12 09:05:16,110 - INFO - Kết nối tới Ollama server thành công.
+2025-09-12 09:05:16,390 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-12 09:05:21,767 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 9, 'score': np.float32(-7.9225845)}, {'corpus_id': 0, 'score': np.float32(-8.12554)}, {'corpus_id': 5, 'score': np.float32(-8.656687)}]
+2025-09-12 09:05:33,194 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-12 13:48:19,859 - INFO - PyTorch CUDA available: False
+2025-09-12 13:48:19,860 - WARNING - No GPU detected, fallback to CPU.
+2025-09-12 13:49:11,659 - INFO - PyTorch CUDA available: False
+2025-09-12 13:49:11,660 - WARNING - No GPU detected, fallback to CPU.
+2025-09-12 13:49:11,666 - INFO - Kết nối tới Ollama server thành công.
+2025-09-12 13:49:11,865 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-12 13:49:16,054 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 2, 'score': np.float32(-3.1092672)}, {'corpus_id': 0, 'score': np.float32(-3.6392598)}, {'corpus_id': 1, 'score': np.float32(-6.267905)}]
+2025-09-12 13:49:16,743 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-12 13:49:47,637 - INFO - PyTorch CUDA available: False
+2025-09-12 13:49:47,638 - WARNING - No GPU detected, fallback to CPU.
+2025-09-12 13:49:47,665 - INFO - Kết nối tới Ollama server thành công.
+2025-09-12 13:49:47,863 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-12 13:49:48,136 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 1, 'score': np.float32(-2.7232113)}, {'corpus_id': 8, 'score': np.float32(-3.7483664)}, {'corpus_id': 0, 'score': np.float32(-4.9742928)}]
+2025-09-12 13:49:48,837 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-18 12:44:14,615 - INFO - PyTorch CUDA available: False
+2025-09-18 12:44:14,658 - WARNING - No GPU detected, fallback to CPU.
+2025-09-18 12:44:20,635 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-18 12:44:38,672 - INFO - PyTorch CUDA available: False
+2025-09-18 12:44:38,672 - WARNING - No GPU detected, fallback to CPU.
+2025-09-18 12:44:38,681 - INFO - Kết nối tới Ollama server thành công.
+2025-09-18 12:44:38,972 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-18 12:44:42,472 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 7, 'score': np.float32(-3.8749447)}, {'corpus_id': 5, 'score': np.float32(-3.9172087)}, {'corpus_id': 1, 'score': np.float32(-4.0564995)}]
+2025-09-18 12:44:51,400 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-18 12:45:59,226 - INFO - PyTorch CUDA available: False
+2025-09-18 12:45:59,226 - WARNING - No GPU detected, fallback to CPU.
+2025-09-18 12:46:14,901 - INFO - PyTorch CUDA available: False
+2025-09-18 12:46:14,902 - WARNING - No GPU detected, fallback to CPU.
+2025-09-18 12:46:14,929 - INFO - Kết nối tới Ollama server thành công.
+2025-09-18 12:46:15,090 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-18 12:46:15,834 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 7, 'score': np.float32(-3.8749447)}, {'corpus_id': 5, 'score': np.float32(-3.9172087)}, {'corpus_id': 1, 'score': np.float32(-4.0564995)}]
+2025-09-18 12:46:16,524 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-09-18 13:13:45,252 - INFO - PyTorch CUDA available: False
+2025-09-18 13:13:45,252 - WARNING - No GPU detected, fallback to CPU.
+2025-09-18 13:13:48,801 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-09-18 13:14:00,601 - INFO - PyTorch CUDA available: False
+2025-09-18 13:14:00,601 - WARNING - No GPU detected, fallback to CPU.
+2025-09-18 13:14:00,608 - INFO - Kết nối tới Ollama server thành công.
+2025-09-18 13:14:00,881 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-09-18 13:14:03,734 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 9, 'score': np.float32(-2.9912367)}, {'corpus_id': 6, 'score': np.float32(-4.95053)}, {'corpus_id': 8, 'score': np.float32(-5.8436284)}]
+2025-09-18 13:14:12,847 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:29:16,403 - INFO - PyTorch CUDA available: False
+2025-11-25 10:29:16,409 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:29:20,946 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-25 10:31:02,951 - INFO - PyTorch CUDA available: False
+2025-11-25 10:31:02,951 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:31:42,296 - INFO - PyTorch CUDA available: False
+2025-11-25 10:31:42,296 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:31:42,321 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:31:42,576 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:31:43,475 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(5.457512)}, {'corpus_id': 1, 'score': np.float32(5.457512)}, {'corpus_id': 2, 'score': np.float32(5.435239)}]
+2025-11-25 10:31:50,786 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:33:20,371 - INFO - PyTorch CUDA available: False
+2025-11-25 10:33:20,372 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:33:20,380 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:33:20,546 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:33:21,243 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(7.810611)}, {'corpus_id': 1, 'score': np.float32(7.810611)}, {'corpus_id': 2, 'score': np.float32(7.810611)}]
+2025-11-25 10:33:22,189 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:33:52,857 - INFO - PyTorch CUDA available: False
+2025-11-25 10:33:52,857 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:33:52,886 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:33:53,067 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:33:53,755 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 8, 'score': np.float32(7.1951656)}, {'corpus_id': 9, 'score': np.float32(7.1951656)}, {'corpus_id': 4, 'score': np.float32(4.4790707)}]
+2025-11-25 10:33:54,565 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:40:07,557 - INFO - PyTorch CUDA available: False
+2025-11-25 10:40:07,557 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:40:17,003 - INFO - PyTorch CUDA available: False
+2025-11-25 10:40:17,004 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:40:17,011 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:40:17,188 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:40:19,112 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 5, 'score': np.float32(4.4790707)}, {'corpus_id': 6, 'score': np.float32(4.4790707)}, {'corpus_id': 7, 'score': np.float32(4.4790707)}]
+2025-11-25 10:40:26,221 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:40:38,019 - INFO - PyTorch CUDA available: False
+2025-11-25 10:40:38,020 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:40:38,027 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:40:38,223 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:40:38,847 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(6.2911415)}, {'corpus_id': 1, 'score': np.float32(6.2911415)}, {'corpus_id': 2, 'score': np.float32(6.2911415)}]
+2025-11-25 10:40:40,011 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:41:24,657 - INFO - PyTorch CUDA available: False
+2025-11-25 10:41:24,657 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:41:24,682 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:41:24,900 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:41:25,301 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(3.0719733)}, {'corpus_id': 1, 'score': np.float32(3.0719733)}, {'corpus_id': 2, 'score': np.float32(3.0719733)}]
+2025-11-25 10:41:26,200 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:48:58,242 - INFO - PyTorch CUDA available: False
+2025-11-25 10:48:58,242 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:48:58,268 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:48:58,533 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:49:00,369 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(2.4841316)}, {'corpus_id': 1, 'score': np.float32(2.4841316)}, {'corpus_id': 2, 'score': np.float32(2.4841316)}]
+2025-11-25 10:49:07,401 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:49:40,914 - INFO - PyTorch CUDA available: False
+2025-11-25 10:49:40,915 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:49:40,922 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:49:41,142 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:49:41,814 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(2.4841316)}, {'corpus_id': 1, 'score': np.float32(2.4841316)}, {'corpus_id': 2, 'score': np.float32(2.4841316)}]
+2025-11-25 10:49:42,480 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:49:50,839 - INFO - PyTorch CUDA available: False
+2025-11-25 10:49:50,839 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:49:50,845 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:49:51,083 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:49:51,679 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 6, 'score': np.float32(3.4585812)}, {'corpus_id': 7, 'score': np.float32(3.4585812)}, {'corpus_id': 8, 'score': np.float32(3.4585812)}]
+2025-11-25 10:49:52,337 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:51:06,283 - INFO - PyTorch CUDA available: False
+2025-11-25 10:51:06,284 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:51:06,290 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:51:06,524 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:51:07,127 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 7, 'score': np.float32(3.4585812)}, {'corpus_id': 8, 'score': np.float32(3.4585812)}, {'corpus_id': 9, 'score': np.float32(3.4585812)}]
+2025-11-25 10:51:07,777 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:51:24,014 - INFO - PyTorch CUDA available: False
+2025-11-25 10:51:24,015 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:51:24,025 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:51:24,249 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:51:24,826 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 7, 'score': np.float32(3.4585812)}, {'corpus_id': 8, 'score': np.float32(3.4585812)}, {'corpus_id': 9, 'score': np.float32(3.4585812)}]
+2025-11-25 10:51:25,459 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:51:28,440 - WARNING - Định dạng file không hỗ trợ: ok.doc
+2025-11-25 10:53:58,473 - INFO - PyTorch CUDA available: False
+2025-11-25 10:53:58,474 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:53:58,481 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:53:58,706 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:53:59,369 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(0.57203424)}, {'corpus_id': 1, 'score': np.float32(0.57203424)}, {'corpus_id': 2, 'score': np.float32(0.57203424)}]
+2025-11-25 10:54:00,546 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:54:03,928 - WARNING - Định dạng file không hỗ trợ: ok.doc
+2025-11-25 10:54:08,748 - INFO - PyTorch CUDA available: False
+2025-11-25 10:54:08,748 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:54:29,212 - INFO - PyTorch CUDA available: False
+2025-11-25 10:54:29,212 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:54:29,232 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:54:29,461 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:54:30,059 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(-4.1319675)}, {'corpus_id': 1, 'score': np.float32(-4.1319675)}, {'corpus_id': 2, 'score': np.float32(-4.1319675)}]
+2025-11-25 10:54:30,924 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:54:41,748 - INFO - PyTorch CUDA available: False
+2025-11-25 10:54:41,748 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 10:54:41,756 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 10:54:41,963 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 10:54:42,654 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(-4.1319675)}, {'corpus_id': 1, 'score': np.float32(-4.1319675)}, {'corpus_id': 2, 'score': np.float32(-4.1319675)}]
+2025-11-25 10:54:43,269 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 10:54:45,607 - WARNING - Định dạng file không hỗ trợ: ok.doc
+2025-11-25 11:01:40,273 - INFO - PyTorch CUDA available: False
+2025-11-25 11:01:40,273 - WARNING - No GPU detected, falling back to CPU.
+2025-11-25 11:01:40,876 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-25 11:02:34,770 - INFO - PyTorch CUDA available: False
+2025-11-25 11:02:34,770 - WARNING - No GPU detected, falling back to CPU.
+2025-11-25 11:02:36,880 - ERROR - Lỗi kết nối tới Ollama server http://10.197.11.5:11435: HTTPConnectionPool(host='10.197.11.5', port=11435): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000227DF1906E0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-11-25 11:02:40,932 - ERROR - Lỗi kết nối tới Ollama server http://10.197.11.5:11435: HTTPConnectionPool(host='10.197.11.5', port=11435): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000227DF032FD0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-11-25 11:02:44,983 - ERROR - Lỗi kết nối tới Ollama server http://10.197.11.5:11435: HTTPConnectionPool(host='10.197.11.5', port=11435): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000227DF0339D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-11-25 11:02:44,984 - ERROR - Lỗi khi tạo Chroma vectorstore: HTTPConnectionPool(host='10.197.11.5', port=11435): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000227DF0339D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-11-25 11:02:44,986 - ERROR - Lỗi khi tạo conversation chain: HTTPConnectionPool(host='10.197.11.5', port=11435): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000227DF0339D0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-11-25 11:02:44,988 - INFO - Đã xử lý file từ thư mục: E://data\Hien trang nang luc ha tang CNTT Da Nang v2 08092025.docx
+2025-11-25 11:02:58,806 - INFO - PyTorch CUDA available: False
+2025-11-25 11:02:58,806 - WARNING - No GPU detected, falling back to CPU.
+2025-11-25 11:02:58,905 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:02:58,954 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-11-25 11:02:59,380 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-25 11:03:04,199 - INFO - Đã xử lý file từ thư mục: E://data\Hien trang nang luc ha tang CNTT Da Nang v2 08092025.docx
+2025-11-25 11:03:17,212 - INFO - PyTorch CUDA available: False
+2025-11-25 11:03:17,213 - WARNING - No GPU detected, falling back to CPU.
+2025-11-25 11:03:17,219 - WARNING - Định dạng file không hỗ trợ: ok.doc
+2025-11-25 11:03:17,492 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:03:17,554 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-11-25 11:03:33,174 - INFO - PyTorch CUDA available: False
+2025-11-25 11:03:33,174 - WARNING - No GPU detected, falling back to CPU.
+2025-11-25 11:03:33,196 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:03:33,466 - INFO - Mô hình gpt-oss:20b đã có sẵn trên server.
+2025-11-25 11:03:37,711 - INFO - Re-ranked with scores: [{'corpus_id': 0, 'score': np.float32(-4.1319675)}] on cpu
+2025-11-25 11:03:49,588 - ERROR - Lỗi khi streaming response: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-11-25 11:03:49,606 - WARNING - Định dạng file không hỗ trợ: ok.doc
+2025-11-25 11:03:49,818 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:03:49,871 - INFO - Mô hình nomic-embed-text:v1.5 đã có sẵn trên server.
+2025-11-25 11:03:49,875 - INFO - File Hien trang nang luc ha tang CNTT Da Nang v2 08092025 (1).docx đã tồn tại trong Chroma DB, bỏ qua.
+2025-11-25 11:04:18,875 - INFO - PyTorch CUDA available: False
+2025-11-25 11:04:18,876 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:04:23,335 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-25 11:05:36,306 - INFO - PyTorch CUDA available: False
+2025-11-25 11:05:36,306 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:05:36,313 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:05:36,573 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:05:37,298 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(4.0151057)}, {'corpus_id': 1, 'score': np.float32(4.0151057)}, {'corpus_id': 2, 'score': np.float32(4.0151057)}]
+2025-11-25 11:05:38,630 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:06:04,951 - INFO - PyTorch CUDA available: False
+2025-11-25 11:06:04,952 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:06:04,959 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:06:05,138 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:06:05,711 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 9, 'score': np.float32(3.251504)}, {'corpus_id': 0, 'score': np.float32(3.1722612)}, {'corpus_id': 1, 'score': np.float32(3.1722612)}]
+2025-11-25 11:06:06,630 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:06:37,392 - INFO - PyTorch CUDA available: False
+2025-11-25 11:06:37,392 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:06:37,400 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:06:37,632 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:06:38,229 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(4.917781)}, {'corpus_id': 1, 'score': np.float32(4.917781)}, {'corpus_id': 2, 'score': np.float32(4.917781)}]
+2025-11-25 11:06:39,158 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:06:51,224 - INFO - PyTorch CUDA available: False
+2025-11-25 11:06:51,224 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:07:17,248 - INFO - PyTorch CUDA available: False
+2025-11-25 11:07:17,249 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:07:17,255 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:07:17,512 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:07:18,094 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(4.917781)}, {'corpus_id': 1, 'score': np.float32(4.917781)}, {'corpus_id': 2, 'score': np.float32(4.917781)}]
+2025-11-25 11:07:18,699 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:07:23,918 - INFO - PyTorch CUDA available: False
+2025-11-25 11:07:23,918 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:07:23,936 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:07:24,165 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:07:24,773 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(4.923935)}, {'corpus_id': 1, 'score': np.float32(4.923935)}, {'corpus_id': 2, 'score': np.float32(4.923935)}]
+2025-11-25 11:07:25,474 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:07:46,770 - INFO - PyTorch CUDA available: False
+2025-11-25 11:07:46,771 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:07:46,778 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:07:47,038 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:07:47,613 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 9, 'score': np.float32(4.5910063)}, {'corpus_id': 0, 'score': np.float32(3.859899)}, {'corpus_id': 1, 'score': np.float32(3.859899)}]
+2025-11-25 11:07:48,914 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:08:13,610 - INFO - PyTorch CUDA available: False
+2025-11-25 11:08:13,610 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:08:33,917 - INFO - PyTorch CUDA available: False
+2025-11-25 11:08:33,917 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:08:33,924 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:08:34,106 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:08:34,692 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(2.3796358)}, {'corpus_id': 1, 'score': np.float32(2.3796358)}, {'corpus_id': 2, 'score': np.float32(2.3796358)}]
+2025-11-25 11:08:35,927 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:10:02,042 - INFO - PyTorch CUDA available: False
+2025-11-25 11:10:02,042 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:10:02,049 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:10:02,249 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:10:02,840 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 9, 'score': np.float32(6.294201)}, {'corpus_id': 0, 'score': np.float32(2.6324363)}, {'corpus_id': 1, 'score': np.float32(2.6324363)}]
+2025-11-25 11:10:03,679 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:12:35,139 - INFO - PyTorch CUDA available: False
+2025-11-25 11:12:35,140 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:15:26,541 - INFO - PyTorch CUDA available: False
+2025-11-25 11:15:26,541 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:15:26,549 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:15:26,756 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:15:28,683 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 9, 'score': np.float32(-0.5248203)}, {'corpus_id': 0, 'score': np.float32(-0.98300296)}, {'corpus_id': 1, 'score': np.float32(-0.98300296)}]
+2025-11-25 11:15:29,455 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:16:25,885 - INFO - PyTorch CUDA available: False
+2025-11-25 11:16:25,886 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:16:25,919 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:16:26,110 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:16:26,813 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 9, 'score': np.float32(-0.5248203)}, {'corpus_id': 0, 'score': np.float32(-0.98300296)}, {'corpus_id': 1, 'score': np.float32(-0.98300296)}]
+2025-11-25 11:16:27,462 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:17:04,090 - WARNING - Định dạng file không hỗ trợ: ok.doc
+2025-11-25 11:17:47,033 - INFO - PyTorch CUDA available: False
+2025-11-25 11:17:47,034 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:17:47,066 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:17:47,282 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:17:47,881 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(-1.2831509)}, {'corpus_id': 1, 'score': np.float32(-1.2831509)}, {'corpus_id': 2, 'score': np.float32(-1.2831509)}]
+2025-11-25 11:17:48,762 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:17:52,777 - WARNING - Định dạng file không hỗ trợ: ok.doc
+2025-11-25 11:17:54,680 - INFO - PyTorch CUDA available: False
+2025-11-25 11:17:54,681 - WARNING - No GPU detected, fallback to CPU.
+2025-11-25 11:17:54,702 - INFO - Kết nối tới Ollama server thành công.
+2025-11-25 11:17:54,881 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-25 11:17:55,486 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(0.0453053)}, {'corpus_id': 1, 'score': np.float32(0.0453053)}, {'corpus_id': 2, 'score': np.float32(0.0453053)}]
+2025-11-25 11:17:56,132 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-25 11:17:58,772 - WARNING - Định dạng file không hỗ trợ: ok.doc
+2025-11-26 07:49:59,142 - INFO - PyTorch CUDA available: False
+2025-11-26 07:49:59,150 - WARNING - No GPU detected, fallback to CPU.
+2025-11-26 07:50:37,267 - INFO - PyTorch CUDA available: False
+2025-11-26 07:50:37,268 - WARNING - No GPU detected, fallback to CPU.
+2025-11-26 07:50:37,276 - INFO - Kết nối tới Ollama server thành công.
+2025-11-26 07:50:37,535 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-26 07:50:39,874 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 9, 'score': np.float32(2.1016645)}, {'corpus_id': 0, 'score': np.float32(1.9069661)}, {'corpus_id': 1, 'score': np.float32(1.9069661)}]
+2025-11-26 07:50:46,874 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-26 07:53:01,086 - INFO - PyTorch CUDA available: False
+2025-11-26 07:53:01,087 - WARNING - No GPU detected, fallback to CPU.
+2025-11-26 07:53:04,735 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-11-26 07:53:59,493 - INFO - PyTorch CUDA available: False
+2025-11-26 07:53:59,493 - WARNING - No GPU detected, fallback to CPU.
+2025-11-26 07:53:59,501 - INFO - Kết nối tới Ollama server thành công.
+2025-11-26 07:53:59,711 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-26 07:54:00,510 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(-0.29185808)}, {'corpus_id': 1, 'score': np.float32(-0.29185808)}, {'corpus_id': 2, 'score': np.float32(-0.29185808)}]
+2025-11-26 07:54:01,868 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-26 07:55:16,528 - INFO - PyTorch CUDA available: False
+2025-11-26 07:55:16,529 - WARNING - No GPU detected, fallback to CPU.
+2025-11-26 07:55:16,537 - INFO - Kết nối tới Ollama server thành công.
+2025-11-26 07:55:16,806 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-26 07:55:17,550 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(-0.29185808)}, {'corpus_id': 1, 'score': np.float32(-0.29185808)}, {'corpus_id': 2, 'score': np.float32(-0.29185808)}]
+2025-11-26 07:55:18,213 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
+2025-11-26 07:55:28,645 - INFO - PyTorch CUDA available: False
+2025-11-26 07:55:28,645 - WARNING - No GPU detected, fallback to CPU.
+2025-11-26 07:55:36,876 - INFO - PyTorch CUDA available: False
+2025-11-26 07:55:36,877 - WARNING - No GPU detected, fallback to CPU.
+2025-11-26 07:55:36,899 - INFO - Kết nối tới Ollama server thành công.
+2025-11-26 07:55:37,193 - INFO - Mô hình gpt-oss:20b sẵn sàng.
+2025-11-26 07:55:37,944 - INFO - Re-ranked 10 docs with scores: [{'corpus_id': 0, 'score': np.float32(4.932211)}, {'corpus_id': 1, 'score': np.float32(-0.29185808)}, {'corpus_id': 2, 'score': np.float32(-0.29185808)}]
+2025-11-26 07:55:39,186 - INFO - HTTP Request: POST http://10.197.11.5:11434/api/chat "HTTP/1.1 200 OK"
